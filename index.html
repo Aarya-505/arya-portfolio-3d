@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arya Mohanrao Mandke | Portfolio</title>
+  <meta name="description" content="Portfolio of Arya Mohanrao Mandke, Computer Engineering student building full-stack web apps and data analytics projects.">
+  <meta name="theme-color" content="#06070c">
+  <meta property="og:title" content="Arya Mohanrao Mandke | Portfolio">
+  <meta property="og:description" content="Full-stack web development, data analytics and AI projects.">
+  <meta property="og:image" content="Images/headshot.jpg">
+  <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.84-2.05 3.78-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1V21H9z"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.38-3.88-1.38-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-images" viewBox="0 0 24 24"><rect x="3" y="5" width="15" height="13" rx="2"/><path d="m3 15 4-4 4 4 3-3 4 4M21 8v11a2 2 0 0 1-2 2H7"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4m-4 4h8m-6-4h4"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5zM6 11v5c3 2.5 9 2.5 12 0v-5"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></symbol>
+</svg>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+
+<header class="nav">
+  <a href="#home" class="brand"><span class="brand-mark">AM</span><span>Arya Mandke</span></a>
+  <ul class="nav-links">
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#journey">Resume</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag reveal"><span class="pulse"></span>Computer Engineering · Pune</span>
+        <h1 class="reveal d1"><span class="line">Arya Mohanrao</span><span class="line grad-text">Mandke</span></h1>
+        <div class="typed-wrap reveal d2">I'm a <span class="typed" data-words='["Computer Engineering Student","Full-Stack Web Developer","Aspiring Data Analyst"]'></span><span class="caret"></span></div>
+        <p class="lead reveal d2">Passionate about web development and data analytics, with a focus on building practical, user-friendly solutions and continuously improving my technical skills.</p>
+        <div class="hero-actions reveal d3">
+          <a href="#projects" class="btn btn-primary">View My Work <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a href="assets/resume/Arya_Mohanrao_Mandke_Resume.pdf" download="Arya_Mohanrao_Mandke_Resume.pdf" class="btn btn-ghost"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg> Download Resume</a>
+        </div>
+        <div class="reveal d3"><div class="socials">
+          <a href="https://www.linkedin.com/in/aryamandke" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg class="ic fill" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+          <a href="https://github.com/Aarya-505" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg class="ic fill" aria-hidden="true"><use href="#i-github"/></svg></a>
+          <a href="https://www.kaggle.com/aryamohanraomandke" target="_blank" rel="noopener" aria-label="Kaggle" title="Kaggle"><span class="kaggle-k">k</span></a>
+          <a href="mailto:aryamandke5@gmail.com" aria-label="Email" title="Email"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></a>
+        </div></div>
+      </div>
+      <div class="portrait-wrap reveal d2">
+        <div class="portrait">
+          <img src="Images/headshot.jpg" alt="Arya Mohanrao Mandke">
+          <div class="chip chip-1"><b class="grad-text">10</b> projects built</div>
+          <div class="chip chip-2"><svg class="ic" aria-hidden="true"><use href="#i-trophy"/></svg> <b class="grad-text">4</b> hackathons</div>
+          <div class="chip chip-3">Data · Web · AI</div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-cue"><i></i>Scroll</div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">About me</span>
+        <h2>Driven by curiosity, <span class="grad-text">learning &amp; technology</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card glass reveal">
+          <h3>Hi, I'm Arya.</h3>
+          <p>I am a Computer Engineering student with a strong interest in web development and data analytics. I enjoy building responsive websites, working with data, and learning how technology can solve real-world problems.</p>
+          <p>Currently, I am focused on improving my technical skills, exploring modern tools and frameworks, and gaining practical experience through projects and internships. I believe in continuous learning and hands-on practice to grow as a developer.</p>
+          <div class="facts">
+            <div class="fact"><span>Current focus</span><b>Web Development &amp; Data Analytics</b></div>
+            <div class="fact"><span>Experience level</span><b>Intermediate (Internship Experience)</b></div>
+            <div class="fact"><span>Education</span><b>B.E. Computer Engineering (2024 – Present)</b></div>
+            <div class="fact"><span>Languages</span><b>English, Hindi, Marathi, Japanese (Basics)</b></div>
+          </div>
+        </div>
+        <div class="stats">
+          <div class="stat glass reveal"><div class="num grad-text" data-count="10" data-suffix="">0</div><div class="lbl">Projects completed</div></div>
+          <div class="stat glass reveal d1"><div class="num grad-text" data-count="12" data-suffix="">0</div><div class="lbl">Technical skills learned</div></div>
+          <div class="stat glass reveal d2"><div class="num grad-text" data-count="150" data-suffix="+">0+</div><div class="lbl">Hours of coding practice</div></div>
+          <div class="stat glass reveal d3"><div class="num grad-text" data-count="3" data-suffix="">0</div><div class="lbl">Years of technical learning</div></div>
+        </div>
+        <div class="about-cta glass reveal">
+          <p>Want the full picture? Grab a copy of my resume.</p>
+          <a href="assets/resume/Arya_Mohanrao_Mandke_Resume.pdf" download="Arya_Mohanrao_Mandke_Resume.pdf" class="btn btn-primary"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg> Download Resume</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Skills</span>
+        <h2>Tools I <span class="grad-text">build with</span></h2>
+        <p>A growing set of technical skills developed through coursework, projects, internships and hackathons. Drag the globe to spin it.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="globe reveal" aria-label="Skills globe">
+          <span class="tag hot">Python</span><span class="tag hot">Power BI</span><span class="tag hot">Django</span><span class="tag hot">SQL</span><span class="tag">DAX</span><span class="tag hot">Tableau</span><span class="tag">Excel</span><span class="tag">Flask</span><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Bootstrap</span><span class="tag">MySQL</span><span class="tag">SQLite</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">TensorFlow</span><span class="tag">OpenCV</span><span class="tag">Streamlit</span><span class="tag">Razorpay</span><span class="tag">ESP8266</span><span class="tag">Arduino</span><span class="tag">Data Modelling</span><span class="tag">Chart.js</span><span class="tag">Librosa</span><span class="tag">Vite</span><span class="tag">Jupyter</span>
+        </div>
+        <div class="skill-groups">
+          <div class="skill-group glass reveal"><h3><span class="dot"></span>Programming &amp; Web</h3><div class="skill"><div class="skill-top"><span>HTML &amp; CSS</span><span>50%</span></div><div class="bar"><i style="--w:50%"></i></div></div><div class="skill"><div class="skill-top"><span>JavaScript (Basics)</span><span>40%</span></div><div class="bar"><i style="--w:40%"></i></div></div><div class="skill"><div class="skill-top"><span>Python</span><span>70%</span></div><div class="bar"><i style="--w:70%"></i></div></div><div class="skill"><div class="skill-top"><span>Django &amp; Flask</span><span>55%</span></div><div class="bar"><i style="--w:55%"></i></div></div><div class="skill"><div class="skill-top"><span>React (Basics)</span><span>35%</span></div><div class="bar"><i style="--w:35%"></i></div></div><div class="skill"><div class="skill-top"><span>Git &amp; GitHub</span><span>30%</span></div><div class="bar"><i style="--w:30%"></i></div></div></div>
+          <div class="skill-group glass reveal d1"><h3><span class="dot" style="background:var(--violet);box-shadow:0 0 12px var(--violet)"></span>Data, AI &amp; IoT</h3><div class="skill"><div class="skill-top"><span>SQL &amp; MySQL</span><span>60%</span></div><div class="bar"><i style="--w:60%"></i></div></div><div class="skill"><div class="skill-top"><span>Data Analysis (Intermediate)</span><span>65%</span></div><div class="bar"><i style="--w:65%"></i></div></div><div class="skill"><div class="skill-top"><span>Power BI</span><span>65%</span></div><div class="bar"><i style="--w:65%"></i></div></div><div class="skill"><div class="skill-top"><span>Tableau</span><span>50%</span></div><div class="bar"><i style="--w:50%"></i></div></div><div class="skill"><div class="skill-top"><span>TensorFlow &amp; OpenCV (Basics)</span><span>40%</span></div><div class="bar"><i style="--w:40%"></i></div></div><div class="skill"><div class="skill-top"><span>IoT (ESP8266 &amp; Arduino)</span><span>40%</span></div><div class="bar"><i style="--w:40%"></i></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY / RESUME -->
+  <section id="journey">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Resume</span>
+        <h2>Experience &amp; <span class="grad-text">journey</span></h2>
+      </div>
+      <div class="journey">
+        <div class="timeline">
+          <div class="t-item glass reveal"><div class="when">Jul 2026 – Aug 2026</div><h3>Data Analytics &amp; Business Intelligence Intern</h3><div class="org">MainCrafts Technology</div><ul><li>Cleaned and analysed retail sales data in Excel and SQL (SQLite) with joins, aggregations, CASE and subqueries</li><li>Built four Power BI dashboards, including an executive dashboard on a star-schema model with DAX measures</li><li>Wrote business insight reports and recommendations from the analysis</li></ul></div><div class="t-item glass reveal"><div class="when">Aug 2026</div><h3>Data Analytics with AI Intern</h3><div class="org">AICTE · IBM SkillsBuild · BharatCares</div><ul><li>Data fundamentals, generative AI and LLMs for data, and IBM Granite models</li><li>Data visualization with Tableau Desktop</li></ul></div><div class="t-item glass reveal"><div class="when">2025</div><h3>Data Analyst Intern</h3><div class="org">NoviTech Pvt. Ltd.</div></div><div class="t-item glass reveal"><div class="when">2025</div><h3>Full Stack Developer Intern</h3><div class="org">NoviTech Pvt. Ltd.</div></div><div class="t-item glass reveal"><div class="when">2025</div><h3>Junior Cybersecurity Analyst Intern</h3><div class="org">Cisco, powered by NIIT Foundation</div></div>
+          <div class="t-item glass reveal"><div class="when">2024 – Present</div><h3><svg class="ic" aria-hidden="true"><use href="#i-cap"/></svg> Bachelor of Engineering, Computer Engineering</h3><div class="org">Dr. D. Y. Patil College of Engineering and Innovation, Varale · Savitribai Phule Pune University</div><ul><li>Core subjects: Data Structures, DBMS, Operating Systems, Computer Networks, Data Mining &amp; Warehousing, Artificial Intelligence</li></ul></div>
+        </div>
+        <div class="side-stack">
+          <div class="side-card glass reveal"><h3><svg class="ic" aria-hidden="true"><use href="#i-award"/></svg> Certifications</h3><ul class="list"><li><span>Google Data Analytics Certificate</span><em>2026</em></li><li><span>Data Science Certification by Infosys</span><em>2026</em></li><li><span>Cisco AI with Data Analytics Certificate</span><em>2026</em></li></ul></div>
+          <div class="side-card glass reveal d1"><h3><svg class="ic" aria-hidden="true"><use href="#i-trophy"/></svg> Hackathons</h3><ul class="list"><li><span>Intelligence Beyond Code 2K26</span><em>Mar 2026</em><small>Vishwakarma Institutes · Team AI Titans · Deepfake Detection</small></li><li><span>Smart India Hackathon 2025</span><em>2025</em><small>Team WebWeavers · EduTracker</small></li><li><span>Villagethon 2025</span><em>2025</em><small>Team GreenCoders · AgriRise</small></li><li><span>Ideathon</span><em>2025</em><small>JeevanNet</small></li></ul></div>
+          <div class="side-card glass reveal d2"><h3><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg> Resume</h3><p style="color:var(--muted);margin:0 0 16px;font-size:15px">One-page PDF with experience, projects and skills.</p><a href="assets/resume/Arya_Mohanrao_Mandke_Resume.pdf" download="Arya_Mohanrao_Mandke_Resume.pdf" class="btn btn-primary btn-sm"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg> Download PDF</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Portfolio</span>
+        <h2>Selected <span class="grad-text">projects</span></h2>
+        <p>Internship work, academic and personal projects across data analytics, web development and AI. Click a card to see screenshots and details.</p>
+      </div>
+      <div class="filters reveal" role="tablist">
+        <button class="filter active" data-filter="*">All Projects</button>
+        <button class="filter" data-filter="data">Data Analytics</button>
+        <button class="filter" data-filter="web">Web Development</button>
+        <button class="filter" data-filter="ai">AI &amp; IoT</button>
+        <button class="filter" data-filter="hack">Hackathons</button>
+      </div>
+      <div class="projects">
+        <article class="p-card glass featured reveal" data-key="maincrafts" data-cats="data" tabindex="0" role="button" aria-label="Open Sales Analytics &amp; Executive BI Dashboards details">
+          <div class="p-media"><span class="p-badge">Internship</span><span class="p-count"><svg class="ic" aria-hidden="true"><use href="#i-images"/></svg> 5</span><img src="Images/MainCrafts/1.jpg" alt="Executive dashboard (Power BI)" loading="lazy"></div>
+          <div class="p-body">
+            <div class="p-meta"><span>Data Analytics</span><span>Jul – Aug 2026</span></div>
+            <h3>Sales Analytics &amp; Executive BI Dashboards</h3>
+            <div class="p-org">MainCrafts Technology</div>
+            <p class="p-desc">Four-week Data Analytics &amp; Business Intelligence internship on retail Superstore sales data. Cleaned and modelled the data in Excel and SQL (SQLite), then built four Power BI dashboards, ending with an executive dashboard on a star-schema model with DAX measures for profit margin, month-over-month growth and category contribution.</p>
+            <div class="tags"><span>Power BI</span><span>DAX</span><span>SQL</span><span>SQLite</span><span>Excel</span></div>
+            <span class="p-more">View details <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </div>
+          <span class="glare"></span>
+        </article><article class="p-card glass featured reveal" data-key="whitelabel" data-cats="web" tabindex="0" role="button" aria-label="Open White-Label E-commerce Platform details">
+          <div class="p-media"><span class="p-count"><svg class="ic" aria-hidden="true"><use href="#i-images"/></svg> 3</span><img src="Images/WhiteLabelStore/1.jpg" alt="Storefront home page (demo shop AURA)" loading="lazy"></div>
+          <div class="p-body">
+            <div class="p-meta"><span>Full-Stack Web Development</span><span>2026</span></div>
+            <h3>White-Label E-commerce Platform</h3>
+            <div class="p-org">Django · Razorpay payments</div>
+            <p class="p-desc">One codebase that gives every vendor their own online store with their name, logo, colours, products, policies and customers. Shoppers get search suggestions, a wishlist, coupons, reviews and checkout with Cash on Delivery or online payment. The owner runs everything from a custom dashboard.</p>
+            <div class="tags"><span>Python</span><span>Django</span><span>Razorpay</span><span>Bootstrap</span><span>SQLite</span></div>
+            <span class="p-more">View details <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </div>
+          <span class="glare"></span>
+        </article><article class="p-card glass reveal" data-key="deepfake" data-cats="ai hack" tabindex="0" role="button" aria-label="Open Multi-Modal Deepfake Detection details">
+          <div class="p-media"><span class="p-badge">Hackathon</span><span class="p-count"><svg class="ic" aria-hidden="true"><use href="#i-images"/></svg> 5</span><img src="Images/DeepfakeDetection/1.jpg" alt="Multi-Modal Deepfake Detection System" loading="lazy"></div>
+          <div class="p-body">
+            <div class="p-meta"><span>AI</span><span>Mar 2026</span></div>
+            <h3>Multi-Modal Deepfake Detection</h3>
+            <div class="p-org">Team AI Titans · Intelligence Beyond Code 2K26, Vishwakarma Institutes</div>
+            <p class="p-desc">Forensic tool that checks uploaded images, videos and audio for AI manipulation and gives a real-vs-fake confidence score. Video frames go through a MesoNet-4 model, audio through MFCC and spectral analysis, and images through Error Level Analysis.</p>
+            <div class="tags"><span>Python</span><span>TensorFlow</span><span>OpenCV</span><span>Librosa</span><span>Streamlit</span></div>
+            <span class="p-more">View details <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </div>
+          <span class="glare"></span>
+        </article><article class="p-card glass reveal" data-key="bharatcares" data-cats="data ai" tabindex="0" role="button" aria-label="Open Data Analytics with AI details">
+          <div class="p-media"><span class="p-badge">Internship</span><span class="p-count"><svg class="ic" aria-hidden="true"><use href="#i-images"/></svg> 3</span><img src="Images/BharatCares/1.jpg" alt="AICTE · IBM SkillsBuild internship: Data Analytics with AI" loading="lazy"></div>
+          <div class="p-body">
+            <div class="p-meta"><span>Data Analytics with AI</span><span>Aug 2026</span></div>
+            <h3>Data Analytics with AI</h3>
+            <div class="p-org">AICTE · IBM SkillsBuild · BharatCares</div>
+            <p class="p-desc">Academic internship on using AI in the analytics workflow: data fundamentals, generative AI and LLMs for working with data, classifying and summarizing data with IBM Granite models, and visualization with Tableau Desktop.</p>
+            <div class="tags"><span>Generative AI</span><span>LLMs</span><span>IBM Granite</span><span>Tableau</span><span>Data Fundamentals</span></div>
+            <span class="p-more">View details <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </div>
+          <span class="glare"></span>
+        </article><article class="p-card glass reveal" data-key="cinebook" data-cats="web" tabindex="0" role="button" aria-label="Open CineBook: Movie Ticket Booking details">
+          <div class="p-media"><span class="p-count"><svg class="ic" aria-hidden="true"><use href="#i-images"/></svg> 4</span><img src="Images/CineBook/1.jpg" alt="Now Showing page" loading="lazy"></div>
+          <div class="p-body">
+            <div class="p-meta"><span>Full-Stack Web Development</span><span>2026</span></div>
+            <h3>CineBook: Movie Ticket Booking</h3>
+            <div class="p-org">Flask REST API · MySQL</div>
+            <p class="p-desc">Ticket booking system where users browse movies, pick a show and theatre, choose seats on a live seat map and book. The Flask API checks seat availability inside a transaction so two people can't book the same seat, and bookings can be looked up by email.</p>
+            <div class="tags"><span>Python</span><span>Flask</span><span>MySQL</span><span>JavaScript</span><span>HTML &amp; CSS</span></div>
+            <span class="p-more">View details <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </div>
+          <span class="glare"></span>
+        </article><article class="p-card glass reveal" data-key="noise" data-cats="ai" tabindex="0" role="button" aria-label="Open Noise Pollution Monitoring System details">
+          <div class="p-media"><span class="p-count"><svg class="ic" aria-hidden="true"><use href="#i-images"/></svg> 4</span><img src="Images/NoiseMonitor/1.jpg" alt="Project home page" loading="lazy"></div>
+          <div class="p-body">
+            <div class="p-meta"><span>IoT</span><span>2026</span></div>
+            <h3>Noise Pollution Monitoring System</h3>
+            <div class="p-org">ESP8266 NodeMCU · Arduino IoT Cloud</div>
+            <p class="p-desc">IoT system that measures environmental sound levels with an ESP8266 and an analog sound sensor, shows readings on an LCD and uploads them to Arduino IoT Cloud. The web dashboard shows a live dB gauge, statistics and a history chart.</p>
+            <div class="tags"><span>IoT</span><span>ESP8266</span><span>Arduino IoT Cloud</span><span>JavaScript</span><span>Chart.js</span></div>
+            <span class="p-more">View details <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </div>
+          <span class="glare"></span>
+        </article><article class="p-card glass reveal" data-key="edutracker" data-cats="web hack" tabindex="0" role="button" aria-label="Open EduTracker details">
+          <div class="p-media"><span class="p-badge">Hackathon</span><span class="p-count"><svg class="ic" aria-hidden="true"><use href="#i-images"/></svg> 3</span><img src="Images/EduTracker/1.png" alt="EduTracker home page" loading="lazy"></div>
+          <div class="p-body">
+            <div class="p-meta"><span>Web Development</span><span>2025</span></div>
+            <h3>EduTracker</h3>
+            <div class="p-org">Team WebWeavers · SIH 2025, Problem Statement 25093</div>
+            <p class="p-desc">Centralized platform for student activity records in colleges. Students add achievements and upload certificates, and faculty verify them from an approval panel, with role-based login and separate student and faculty dashboards.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>Flask</span></div>
+            <span class="p-more">View details <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </div>
+          <span class="glare"></span>
+        </article><article class="p-card glass reveal" data-key="agririse" data-cats="web hack" tabindex="0" role="button" aria-label="Open AgriRise details">
+          <div class="p-media"><span class="p-badge">Hackathon</span><span class="p-count"><svg class="ic" aria-hidden="true"><use href="#i-images"/></svg> 4</span><img src="Images/AgriRise/3.jpg" alt="AgriRise prototype home page" loading="lazy"></div>
+          <div class="p-body">
+            <div class="p-meta"><span>Web Development</span><span>2025</span></div>
+            <h3>AgriRise</h3>
+            <div class="p-org">Team GreenCoders</div>
+            <p class="p-desc">Platform that helps farmers sell crop residue to biofuel and compost buyers instead of burning it, with micro-insurance quotes and a farmer chatbot. Built as a React prototype for the hackathon.</p>
+            <div class="tags"><span>React</span><span>Vite</span><span>JavaScript</span><span>CSS</span></div>
+            <span class="p-more">View details <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </div>
+          <span class="glare"></span>
+        </article><article class="p-card glass reveal" data-key="jeevannet" data-cats="ai hack" tabindex="0" role="button" aria-label="Open JeevanNet details">
+          <div class="p-media"><span class="p-badge">Hackathon</span><span class="p-count"><svg class="ic" aria-hidden="true"><use href="#i-images"/></svg> 3</span><img src="Images/JeevanNet/3.png" alt="JeevanNet prototype flow" loading="lazy"></div>
+          <div class="p-body">
+            <div class="p-meta"><span>AI &amp; Machine Learning</span><span>2025</span></div>
+            <h3>JeevanNet</h3>
+            <div class="p-org">Emotion-aware student wellbeing system</div>
+            <p class="p-desc">Python prototype that reads a webcam feed, detects facial emotions with an emotion score, tracks repeated signs of distress per person over time, and sends a silent alert to the institution's counselling staff.</p>
+            <div class="tags"><span>Python</span><span>OpenCV</span><span>FER</span><span>Jupyter</span></div>
+            <span class="p-more">View details <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </div>
+          <span class="glare"></span>
+        </article><article class="p-card glass reveal" data-key="littlescholar" data-cats="web" tabindex="0" role="button" aria-label="Open The Little Scholar Preschool Website details">
+          <div class="p-media"><span class="p-count"><svg class="ic" aria-hidden="true"><use href="#i-images"/></svg> 3</span><img src="Images/LittleScholar/1.jpg" alt="Home page" loading="lazy"></div>
+          <div class="p-body">
+            <div class="p-meta"><span>Web Development</span><span>2026</span></div>
+            <h3>The Little Scholar Preschool Website</h3>
+            <div class="p-org">Website for a preschool in Vadgaon, Pune</div>
+            <p class="p-desc">Responsive website for a real preschool with programs, an event gallery, an ISO certification section, a schedule-a-visit form, WhatsApp chat and announcement popups.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span></div>
+            <span class="p-more">View details <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </div>
+          <span class="glare"></span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Contact</span>
+        <h2>Let's build <span class="grad-text">something</span></h2>
+        <p>Contact me for project opportunities or professional discussions.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info glass reveal">
+          <h3>Contact Info</h3>
+          <p>You can reach out to me through the details below for project collaboration.</p>
+          <div class="c-item"><span class="c-ic"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg></span><div><span>Location</span><b>Pune, Maharashtra</b></div></div>
+          <a class="c-item" href="mailto:aryamandke5@gmail.com"><span class="c-ic"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></span><div><span>Email</span><b>aryamandke5@gmail.com</b></div></a>
+          <a class="c-item" href="https://www.linkedin.com/in/aryamandke" target="_blank" rel="noopener"><span class="c-ic"><svg class="ic fill" aria-hidden="true"><use href="#i-linkedin"/></svg></span><div><span>LinkedIn</span><b>linkedin.com/in/aryamandke</b></div></a>
+          <a class="c-item" href="https://github.com/Aarya-505" target="_blank" rel="noopener"><span class="c-ic"><svg class="ic fill" aria-hidden="true"><use href="#i-github"/></svg></span><div><span>GitHub</span><b>github.com/Aarya-505</b></div></a>
+          <a class="c-item" href="https://www.kaggle.com/aryamohanraomandke" target="_blank" rel="noopener"><span class="c-ic"><span class="kaggle-k">k</span></span><div><span>Kaggle</span><b>kaggle.com/aryamohanraomandke</b></div></a>
+        </div>
+        <form class="contact-form glass reveal d1" id="contact-form" name="contact" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact">
+          <p class="hp"><label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <h3>Get In Touch</h3>
+          <p>Use the form below to contact me regarding projects or professional inquiries.</p>
+          <div class="f-row">
+            <div class="field"><input id="f-name" name="name" type="text" placeholder=" " required autocomplete="name"><label for="f-name">Your Name</label></div>
+            <div class="field"><input id="f-email" name="email" type="email" placeholder=" " required autocomplete="email"><label for="f-email">Your Email</label></div>
+          </div>
+          <div class="field"><input id="f-subject" name="subject" type="text" placeholder=" " required><label for="f-subject">Subject</label></div>
+          <div class="field"><textarea id="f-msg" name="message" placeholder=" " required></textarea><label for="f-msg">Message</label></div>
+          <div class="form-status" role="status" aria-live="polite"></div>
+          <button type="submit" class="btn btn-primary"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg> Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container foot">
+    <span>© <span id="year">2026</span> Arya Mohanrao Mandke. All rights reserved.</span>
+    <div class="socials">
+          <a href="https://www.linkedin.com/in/aryamandke" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg class="ic fill" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+          <a href="https://github.com/Aarya-505" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg class="ic fill" aria-hidden="true"><use href="#i-github"/></svg></a>
+          <a href="https://www.kaggle.com/aryamohanraomandke" target="_blank" rel="noopener" aria-label="Kaggle" title="Kaggle"><span class="kaggle-k">k</span></a>
+          <a href="mailto:aryamandke5@gmail.com" aria-label="Email" title="Email"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></a>
+        </div>
+  </div>
+</footer>
+
+<!-- Project details modal -->
+<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="m-title">
+  <div class="modal-backdrop"></div>
+  <div class="modal-box">
+    <button class="m-close" aria-label="Close">✕</button>
+    <div class="m-gallery">
+      <div class="m-stage">
+        <img src="" alt="">
+        <button class="m-nav m-prev" aria-label="Previous image"><svg class="ic" aria-hidden="true"><use href="#i-left"/></svg></button>
+        <button class="m-nav m-next" aria-label="Next image"><svg class="ic" aria-hidden="true"><use href="#i-right"/></svg></button>
+      </div>
+      <div class="m-cap"></div>
+      <div class="m-thumbs"></div>
+    </div>
+    <div class="m-info">
+      <div class="p-meta m-cat"></div>
+      <h3 class="m-title" id="m-title"></h3>
+      <div class="p-org m-org"></div>
+      <p class="m-desc"></p>
+      <ul class="m-points"></ul>
+      <div class="tags m-tags"></div>
+      <div class="m-links"></div>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="project-data">{"maincrafts": {"title": "Sales Analytics &amp; Executive BI Dashboards", "org": "MainCrafts Technology", "cat": "Data Analytics · Internship", "year": "Jul – Aug 2026", "desc": "Four-week Data Analytics &amp; Business Intelligence internship on retail Superstore sales data. Cleaned and modelled the data in Excel and SQL (SQLite), then built four Power BI dashboards, ending with an executive dashboard on a star-schema model with DAX measures for profit margin, month-over-month growth and category contribution.", "points": ["West region drives the most revenue; Consumer segment brings in about 50% of sales", "Strong Q4 peak (Nov–Dec) and a recurring Q1 slump", "Higher discounts sharply cut profit margins"], "tags": ["Power BI", "DAX", "SQL", "SQLite", "Excel", "Data Modelling"], "imgs": [["Images/MainCrafts/1.jpg", "Executive dashboard (Power BI)"], ["Images/MainCrafts/2.jpg", "Business KPI dashboard with SQL joins"], ["Images/MainCrafts/3.jpg", "Variance and growth dashboard"], ["Images/MainCrafts/4.jpg", "Sales overview dashboard"], ["Images/MainCrafts/5.jpg", "Star-schema data model"]], "links": [["assets/docs/MainCrafts_Internship_Certificate.pdf", "bi-patch-check", "Certificate"], ["assets/docs/MainCrafts_Letter_of_Recommendation.pdf", "bi-file-earmark-text", "Recommendation"]]}, "whitelabel": {"title": "White-Label E-commerce Platform", "org": "Django · Razorpay payments", "cat": "Full-Stack Web Development", "year": "2026", "desc": "One codebase that gives every vendor their own online store with their name, logo, colours, products, policies and customers. Shoppers get search suggestions, a wishlist, coupons, reviews and checkout with Cash on Delivery or online payment. The owner runs everything from a custom dashboard.", "points": ["Razorpay checkout (UPI, cards, net banking) with server-side signature verification and a webhook for payment confirmation", "Owner dashboard for orders, products, stock alerts, coupons, banners and store settings", "66 automated tests, including the full payment flow; deploy script for PythonAnywhere"], "tags": ["Python", "Django", "Razorpay", "Bootstrap", "SQLite", "JavaScript"], "imgs": [["Images/WhiteLabelStore/1.jpg", "Storefront home page (demo shop AURA)"], ["Images/WhiteLabelStore/2.jpg", "Owner dashboard overview"], ["Images/WhiteLabelStore/3.jpg", "Store settings with Razorpay payment status"]], "links": null}, "deepfake": {"title": "Multi-Modal Deepfake Detection", "org": "Team AI Titans · Intelligence Beyond Code 2K26, Vishwakarma Institutes", "cat": "AI · Hackathon", "year": "Mar 2026", "desc": "Forensic tool that checks uploaded images, videos and audio for AI manipulation and gives a real-vs-fake confidence score. Video frames go through a MesoNet-4 model, audio through MFCC and spectral analysis, and images through Error Level Analysis.", "points": null, "tags": ["Python", "TensorFlow", "OpenCV", "Librosa", "Streamlit"], "imgs": [["Images/DeepfakeDetection/1.jpg", "Multi-Modal Deepfake Detection System"], ["Images/DeepfakeDetection/2.jpg", "System architecture and workflow"], ["Images/DeepfakeDetection/3.jpg", "Audio and image forensics"], ["Images/DeepfakeDetection/4.jpg", "Technical stack"], ["Images/DeepfakeDetection/5.jpg", "Certificate of participation"]], "links": null}, "bharatcares": {"title": "Data Analytics with AI", "org": "AICTE · IBM SkillsBuild · BharatCares", "cat": "Data Analytics with AI · Internship", "year": "Aug 2026", "desc": "Academic internship on using AI in the analytics workflow: data fundamentals, generative AI and LLMs for working with data, classifying and summarizing data with IBM Granite models, and visualization with Tableau Desktop.", "points": null, "tags": ["Generative AI", "LLMs", "IBM Granite", "Tableau", "Data Fundamentals"], "imgs": [["Images/BharatCares/1.jpg", "AICTE · IBM SkillsBuild internship: Data Analytics with AI"], ["Images/BharatCares/2.jpg", "Internship completion certificate"], ["Images/BharatCares/3.jpg", "Skill badges earned"]], "links": [["assets/docs/AICTE_IBM_BharatCares_Internship_Certificate.pdf", "bi-patch-check", "Certificate"]]}, "cinebook": {"title": "CineBook: Movie Ticket Booking", "org": "Flask REST API · MySQL", "cat": "Full-Stack Web Development", "year": "2026", "desc": "Ticket booking system where users browse movies, pick a show and theatre, choose seats on a live seat map and book. The Flask API checks seat availability inside a transaction so two people can't book the same seat, and bookings can be looked up by email.", "points": null, "tags": ["Python", "Flask", "MySQL", "JavaScript", "HTML &amp; CSS"], "imgs": [["Images/CineBook/1.jpg", "Now Showing page"], ["Images/CineBook/2.jpg", "Interactive seat selection"], ["Images/CineBook/3.jpg", "Booking summary and confirmation"], ["Images/CineBook/4.jpg", "My Bookings lookup"]], "links": null}, "noise": {"title": "Noise Pollution Monitoring System", "org": "ESP8266 NodeMCU · Arduino IoT Cloud", "cat": "IoT", "year": "2026", "desc": "IoT system that measures environmental sound levels with an ESP8266 and an analog sound sensor, shows readings on an LCD and uploads them to Arduino IoT Cloud. The web dashboard shows a live dB gauge, statistics and a history chart.", "points": null, "tags": ["IoT", "ESP8266", "Arduino IoT Cloud", "JavaScript", "Chart.js"], "imgs": [["Images/NoiseMonitor/1.jpg", "Project home page"], ["Images/NoiseMonitor/2.jpg", "Live monitoring dashboard"], ["Images/NoiseMonitor/3.jpg", "Hardware and pin connections"], ["Images/NoiseMonitor/4.jpg", "About the project"]], "links": null}, "edutracker": {"title": "EduTracker", "org": "Team WebWeavers · SIH 2025, Problem Statement 25093", "cat": "Web Development · Smart India Hackathon 2025", "year": "2025", "desc": "Centralized platform for student activity records in colleges. Students add achievements and upload certificates, and faculty verify them from an approval panel, with role-based login and separate student and faculty dashboards.", "points": null, "tags": ["HTML", "CSS", "JavaScript", "Python", "Flask"], "imgs": [["Images/EduTracker/1.png", "EduTracker home page"], ["Images/EduTracker/2.png", "Role-based login"], ["Images/EduTracker/3.png", "Student dashboard"]], "links": null}, "agririse": {"title": "AgriRise", "org": "Team GreenCoders", "cat": "Web Development · Villagethon 2025", "year": "2025", "desc": "Platform that helps farmers sell crop residue to biofuel and compost buyers instead of burning it, with micro-insurance quotes and a farmer chatbot. Built as a React prototype for the hackathon.", "points": null, "tags": ["React", "Vite", "JavaScript", "CSS"], "imgs": [["Images/AgriRise/3.jpg", "AgriRise prototype home page"], ["Images/AgriRise/4.jpg", "Marketplace: list waste and contact buyers"], ["Images/AgriRise/1.png", "Pitch: AgriRise"], ["Images/AgriRise/2.png", "The challenge AgriRise solves"]], "links": null}, "jeevannet": {"title": "JeevanNet", "org": "Emotion-aware student wellbeing system", "cat": "AI &amp; Machine Learning · Ideathon", "year": "2025", "desc": "Python prototype that reads a webcam feed, detects facial emotions with an emotion score, tracks repeated signs of distress per person over time, and sends a silent alert to the institution's counselling staff.", "points": null, "tags": ["Python", "OpenCV", "FER", "Jupyter"], "imgs": [["Images/JeevanNet/3.png", "JeevanNet prototype flow"], ["Images/JeevanNet/1.png", "Emotion detection code"], ["Images/JeevanNet/2.png", "Emotion and score output"]], "links": null}, "littlescholar": {"title": "The Little Scholar Preschool Website", "org": "Website for a preschool in Vadgaon, Pune", "cat": "Web Development", "year": "2026", "desc": "Responsive website for a real preschool with programs, an event gallery, an ISO certification section, a schedule-a-visit form, WhatsApp chat and announcement popups.", "points": null, "tags": ["HTML", "CSS", "JavaScript", "Bootstrap"], "imgs": [["Images/LittleScholar/1.jpg", "Home page"], ["Images/LittleScholar/2.jpg", "Certification section"], ["Images/LittleScholar/3.jpg", "Why families love us"]], "links": null}}</script>
+<script type="module" src="assets/js/scene.js"></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
